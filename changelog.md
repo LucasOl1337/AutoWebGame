@@ -212,3 +212,99 @@ See patchnotes.md for details, research, multi-agent note.
 ---
 Prior entries (2026-06-02 safe and before) in git history.
 <!-- 2026-06-07 safe sync -->
+
+<!-- safe-commit-audit:2026-07-17 -->
+## Snapshot detalhado — 2026-07-17
+
+### Linha de base
+
+- **Local:** `99a3de2f4310` em `main`, datado de 2026-07-16T10:34:17-03:00.
+- **GitHub/upstream:** `99a3de2f4310` via `origin/main`; origin `https://github.com/LucasOl1337/AutoWebGame.git`.
+- **Relação no momento da auditoria:** 0 atrás / 0 à frente.
+- **Escopo:** commits e mudanças observados nas últimas 500 horas, com o estado não commitado preservado separadamente.
+
+### Histórico de commits na janela de 500 horas
+
+- `99a3de2` — 2026-07-16T10:34:17-03:00 — **LucasOl1337** — chore: remove parallel workshop residue
+- `590d57c` — 2026-07-16T10:25:46-03:00 — **LucasOl1337** — feat: consolidate canonical v0.4.4 release
+- `88d4aa3` — 2026-07-16T09:27:52-03:00 — **LucasOl1337** — feat: publish continuous room canary until first round (#41)
+- `4b5bc3d` — 2026-07-16T06:33:41-03:00 — **LucasOl1337** — test: wait for production preview rerender (#40)
+- `28c44a5` — 2026-07-16T06:24:25-03:00 — **LucasOl1337** — feat: publish Arcane Citadel canonical arena (#40)
+- `e9918e5` — 2026-07-16T03:34:45-03:00 — **LucasOl1337** — feat: publish canonical character selection (#39)
+- `c3fa8dd` — 2026-07-16T02:15:08-03:00 — **LucasOl1337** — feat: complete canonical Launcher journeys (#38)
+- `6e982d3` — 2026-07-16T00:58:07-03:00 — **LucasOl1337** — feat: publish canonical FrontendKernel launcher (#37)
+- `1232655` — 2026-07-15T20:40:16-03:00 — **LucasOl1337** — feat: add canonical headless series runner (#36)
+- `4112774` — 2026-07-15T19:49:35-03:00 — **LucasOl1337** — feat(bot-lab): prove deterministic headless rounds (#27)
+- `af56003` — 2026-07-15T13:02:32-03:00 — **LucasOl1337** — docs: chart Bomba PvP reconstruction
+- `1c7e826` — 2026-07-15T11:34:32-03:00 — **LucasOl1337** — docs(codegraph): record PBKDF2 compatibility fix
+- `f415666` — 2026-07-15T11:33:17-03:00 — **LucasOl1337** — fix(auth): honor worker PBKDF2 limit
+- `284cfba` — 2026-07-15T11:23:41-03:00 — **LucasOl1337** — docs(codegraph): refresh clean auth inventory
+- `1ebe465` — 2026-07-15T11:19:08-03:00 — **LucasOl1337** — fix(auth): harden identity conflicts and throttling
+- `96d6e91` — 2026-07-15T11:06:11-03:00 — **LucasOl1337** — feat(gameplay): add bomb kick impact feedback
+- `82747a0` — 2026-07-15T10:50:42-03:00 — **LucasOl1337** — feat(auth): unify player and admin accounts
+- `50e1139` — 2026-07-15T10:16:03-03:00 — **LucasOl1337** — feat(gameplay): show armed pickup chain in HUD
+- `2c6bb53` — 2026-07-15T09:39:25-03:00 — **LucasOl1337** — feat(gameplay): show objective while paused
+- `014cf43` — 2026-07-15T09:25:42-03:00 — **LucasOl1337** — test(bot): expose short fuse safety check
+- `33704a0` — 2026-07-15T08:55:52-03:00 — **LucasOl1337** — test(gameplay): cover arena theme and fuse halo
+- `e4983af` — 2026-07-15T08:55:15-03:00 — **LucasOl1337** — docs(coordination): record consolidated worktree state
+- `5a4b05a` — 2026-07-15T08:55:13-03:00 — **LucasOl1337** — fix(audio): preserve accepted playback sequencing
+- `818bd11` — 2026-07-15T08:55:12-03:00 — **LucasOl1337** — feat(runtime): extend game and worker integration
+- `2f3d50f` — 2026-07-15T08:55:10-03:00 — **LucasOl1337** — feat(ui): refine combat presentation and guidance
+- `9c11e17` — 2026-07-15T08:54:53-03:00 — **LucasOl1337** — feat(labs): add bot behavior diagnostics
+- `6df3154` — 2026-07-15T08:54:51-03:00 — **LucasOl1337** — feat(bot): improve tactical targeting and survival
+- `a8bd458` — 2026-07-15T08:54:49-03:00 — **LucasOl1337** — feat(lab): strengthen autonomous improvement control
+- `b4fbc43` — 2026-07-15T08:52:55-03:00 — **LucasOl1337** — docs(ledger): consolidate staged gameplay records
+- `b7fc150` — 2026-07-15T08:13:41-03:00 — **LucasOl1337** — docs(readme): clarify player objective
+- `952ac7e` — 2026-07-15T06:51:04-03:00 — **LucasOl1337** — fix(crocodilo): preserve motion on invalid skill ticks
+- `8eabdbc` — 2026-07-15T06:26:28-03:00 — **LucasOl1337** — fix(ranni): reject mismatched skill updates
+- `262bedf` — 2026-07-15T06:12:25-03:00 — **LucasOl1337** — fix(nico): preserve velocity on invalid beam delta
+- `7dbfb2c` — 2026-07-15T05:42:50-03:00 — **LucasOl1337** — fix(gameplay): standardize short fuse label
+- `9207042` — 2026-07-15T05:28:45-03:00 — **LucasOl1337** — fix(gameplay): ignore invalid Crocodilo skill deltas
+- `14fe1c9` — 2026-07-15T05:10:36-03:00 — **LucasOl1337** — fix(netcode): ignore duplicate input sequences
+- `259bc52` — 2026-07-15T04:40:49-03:00 — **LucasOl1337** — fix(gameplay): recover invalid pickup chain state
+- `a10cc8f` — 2026-07-15T04:24:45-03:00 — **LucasOl1337** — fix(gameplay): clarify short fuse effect label
+- `e1b66f4` — 2026-07-15T04:06:42-03:00 — **LucasOl1337** — fix(gameplay): guard Killer Bee dash delta
+- `675cfde` — 2026-07-15T03:51:16-03:00 — **LucasOl1337** — feat(onboarding): clarify round objective
+- `8b9b884` — 2026-07-15T03:39:54-03:00 — **LucasOl1337** — feat(onboarding): clarify ultimate action
+- `90f028e` — 2026-07-15T03:30:34-03:00 — **LucasOl1337** — fix(skills): ignore non-finite timer delta
+- `55e55bf` — 2026-07-15T03:14:05-03:00 — **LucasOl1337** — fix(gameplay): guard Nico channel delta
+- `c101d16` — 2026-07-15T02:54:09-03:00 — **LucasOl1337** — fix(gameplay): guard Ranni channel delta
+- `dec6f25` — 2026-07-15T02:36:36-03:00 — **LucasOl1337** — feat(ux): clarify pause resume shortcut
+- `242c485` — 2026-07-15T02:11:05-03:00 — **LucasOl1337** — fix(gameplay): guard pickup chain timer inputs
+- `0bca628` — 2026-07-15T01:39:58-03:00 — **LucasOl1337** — feat(audio): alternate explosion variants deterministically
+- `73f6107` — 2026-07-15T01:25:29-03:00 — **LucasOl1337** — fix(gameplay): preserve balanced speed drop pool
+- `b978a42` — 2026-07-15T00:56:46-03:00 — **LucasOl1337** — feat(audio): distinguish crate break weight
+- `0ec80dc` — 2026-07-15T00:46:57-03:00 — **LucasOl1337** — fix(skill): ignore nonpositive cooldown delta
+- `b57d6ad` — 2026-07-15T00:10:36-03:00 — **LucasOl1337** — fix(audio): prioritize match win cue
+- `08bf13e` — 2026-07-14T23:59:18-03:00 — **LucasOl1337** — fix(gameplay): guard crocodilo skill timing
+- `58af56b` — 2026-07-14T23:35:38-03:00 — **LucasOl1337** — feat(audio): clarify match start cue
+- `18e9d32` — 2026-07-14T23:22:39-03:00 — **LucasOl1337** — fix(gameplay): ignore nonpositive pickup-chain delta
+- `1b37ed3` — 2026-07-14T23:09:44-03:00 — **LucasOl1337** — feat(ux): clarify double KO scoring outcome
+- `b0b3d92` — 2026-07-14T22:53:57-03:00 — **LucasOl1337** — fix(gameplay): guard nico skill against invalid delta
+- `a60845f` — 2026-07-14T22:38:42-03:00 — **LucasOl1337** — fix(gameplay): keep Killer Bee dash finite on zero tick
+- `7504674` — 2026-07-14T21:54:00-03:00 — **LucasOl1337** — fix(bot): adapt BFS radius to speed level
+- `45be8b5` — 2026-07-14T21:31:12-03:00 — **LucasOl1337** — feat(audio): vary crate break timbre
+- `678d843` — 2026-07-14T21:12:04-03:00 — **LucasOl1337** — fix(render): fade player shadow after death
+- … e mais 20 commit(s).
+
+### Mudanças do working tree que compõem o próximo estado
+
+#### Versionadas/modificadas
+
+- Nenhuma mudança versionada pendente.
+
+#### Novas/não rastreadas
+
+- Nenhuma mudança não rastreada pendente.
+
+### Decisões de reconciliação
+
+- O histórico remoto foi pesquisado após atualização das refs; os hashes acima fixam a comparação usada neste documento.
+- Commits remotos não serão sobrescritos por *force push*.
+- Mudanças paralelas equivalentes são consideradas já absorvidas quando o conteúdo canônico contém a mesma intenção e testes iguais ou mais completos.
+- Mudanças paralelas disjuntas devem ser integradas por commit/cherry-pick ou merge normal, mantendo autoria e evidência.
+- Arquivos operacionais ou sensíveis detectados permanecem locais e são explicitamente excluídos do stage.
+
+### Estado desta entrada
+
+**Preparado para safe commit**, condicionado à revisão do stage, verificação de segredos, sincronização não destrutiva com o upstream e checks do repositório.
